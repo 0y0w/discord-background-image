@@ -1,2 +1,4 @@
 # discord-background-image-
-picture files to be used in discord background
+Picture files for use as Discord backgrounds.
+
+All files are from the internet.
